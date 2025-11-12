@@ -1,0 +1,130 @@
+/* General Page Styling */
+body {
+    background-color: rgb(238, 247, 238); 
+    color: black; /* Default text color */
+    font-family: Arial, Helvetica, sans-serif; /* Main font for text */
+    margin: 0;
+    padding: 0;
+    line-height: 2.0; /* Improves text readability */
+    margin: auto;
+    width: 90%;
+  }
+  
+  /* Header Styling */
+  header {
+    background-color: rgb(56, 109, 7); /* Soft blue background for header */
+    color: black;
+    text-align: center; /* Center the text */
+    padding: 30px 0; /* Adds space above and below text */
+    width: 100%;
+    margin: auto;
+    
+  }
+  
+  /* Headings */
+  h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif; /* Different font for headings */
+    color: black;
+  }
+  
+  h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+  }
+  
+  /* Navigation Bar */
+  nav {
+    text-align: center; 
+    background-color: white;
+    padding: 10px 0;
+    margin: auto;
+    width: 100%;
+  }
+  
+  nav a {
+    color: rgb(28, 49, 0);
+    text-decoration: none; 
+    margin: 15px;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: blue; /* Changes color when hovered */
+    text-decoration: underline; /* Adds underline on hover */
+  }
+  
+  main {
+    padding: 20px;
+    margin: auto;
+  }
+  
+  /* Section Styling */
+  section {
+    background-color: white;
+    border: 1px solid rgb(163, 163, 163);
+    margin: 35px 0;
+    padding: 20px;
+    border-radius: 5px; /* Rounded corners */
+    line-height: 1.8; /* Better spacing between lines */
+    
+    
+  }
+  
+  /* ===== Individual Section Fonts */
+ #home{
+    font-size: 13pt;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande','Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 246, 233);
+ }
+ #attractions{
+    font-size: 13pt;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande','Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 246, 233);
+ 
+ }
+ #attractions img{
+    width: 30%;
+    margin-left: 7%;
+    margin-bottom: 3%;
+    
+ }
+ #food{
+    font-size: 13pt;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande','Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 246, 233);
+ }
+ #food img {
+    width: 15%;
+    display: inline;
+ }
+ #contact{
+    font-size: 13pt;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande','Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 246, 233);
+
+ }
+  
+  /* List Styling */
+  ul {
+    list-style-type: none; /* Removes default bullet points */
+    padding: 0;
+  }
+  
+  ul li {
+    margin-bottom: 8px;
+    color: rgb(83, 83, 83);
+    
+  }
+  
+  /* Footer Styling */
+  footer {
+    background-color: #d0f871; /* Light background different from header */
+    text-align: center;
+    padding: 15px 0;
+    font-size: 8pt; /* Smaller footer text */
+    color: rgb(100, 99, 99);
+    margin-top: 30px;
+    margin: auto;
+    width: 100%;
+  }
+  
